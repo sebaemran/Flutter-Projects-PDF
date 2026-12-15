@@ -18,4 +18,4 @@ Flutter · Dart · Firebase · Hive · SharedPreferences · REST APIs
 
 ---
 
-**Portfolio:** [Visit My Portfolio](https://github.com/sebaemran/My_Portfoilo)
+**Portfolio:** [Visit My Portfolio](https://sebaemran.github.io/My_Portfoilo/)
